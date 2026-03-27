@@ -44,7 +44,7 @@ We recommend these tools for the best development experience:
 
 - **[Local by Flywheel](https://localwp.com/)** or **[XAMPP](https://www.apachefriends.org/)** for local WordPress
 - **[WP-CLI](https://wp-cli.org/)** for WordPress command-line operations
-- **[PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer)** for code standards
+- **[PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer)** for code standards
 - **[Composer](https://getcomposer.org/)** for PHP dependencies
 
 ## 🛠️ Development Setup
